@@ -116,22 +116,12 @@ Data Science undergraduate with a strong foundation in **Data Analysis, Machine 
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=real-huzaifa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=real-huzaifa&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 *The gap between a model in a notebook and a model people can actually use — that gap is where the real work lives.*
 
 <img src="https://komarev.com/ghpvc/?username=real-huzaifa&style=flat-square&color=2F81F7" alt="Profile views" />
+
+---
 
 </div>
