@@ -92,7 +92,7 @@ Data Science undergraduate with a strong foundation in **Data Analysis, Machine 
 ### 🔍 [Fraud Detection System & Live API](https://github.com/real-huzaifa/Fraud-Detection-Api)
 `LightGBM` `FastAPI` `Docker` `Cloud Deployment`
 
-**[▶ Try the live API](https://fraud-detection-api.containers.snapdeploy.app/docs)** — it's actually running.
+**[▶ Try the live API](https://real-huzaifa.github.io/fraud-detection-demo/)** — it's actually running.
 
 - Built an end-to-end fraud detection system on the IEEE-CIS dataset (**590,000+ transactions, 3.5% fraud rate**), using a time-based train/test split to prevent temporal leakage.
 - Trained a LightGBM model with class-weighting for severe class imbalance, achieving **PR-AUC of 0.548** against a 0.186 logistic regression baseline; selected PR-AUC over accuracy given the 3.5% positive rate.
