@@ -103,6 +103,8 @@ Data Science undergraduate with a strong foundation in **Data Analysis, Machine 
 ### 📉 Customer Churn Prediction Dashboard
 `Machine Learning` `Python` `Scikit-learn` `Streamlit`
 
+**[▶ Try the live demo](https://customer-churns-prediction-dashboard.streamlit.app/)**
+
 - Built an end-to-end customer churn prediction system on the Telco dataset (**7,000+ customers**), comparing Logistic Regression, Random Forest, and XGBoost.
 - Selected Logistic Regression as the final model based on **recall (0.78)** and **ROC-AUC (0.84)**, the metrics most aligned with early identification of at-risk customers.
 - Deployed the model through an interactive Streamlit dashboard providing live churn-probability scoring and Low/Medium/High risk segmentation for retention targeting.
